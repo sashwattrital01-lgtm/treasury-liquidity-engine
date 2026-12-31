@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1019"/>
+      <stop offset="100%" stop-color="#05070a"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  
+  <!-- Header -->
+  <rect x="0" y="0" width="1200" height="64" fill="#0f172a"/>
+  <text x="32" y="42" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#fbbf24">Corporate Treasury &amp; Cash-Flow Liquidity Forecaster</text>
+  <text x="880" y="42" font-family="ui-monospace, monospace" font-size="12" fill="#9ca3af">Exact Decimal · Integer Cents · v0.1.0</text>
+  
+  <!-- KPI Cards -->
+  <g transform="translate(32, 100)">
+    <rect x="0" y="0" width="272" height="120" fill="url(#card)" stroke="#1f2937" stroke-width="1" rx="12"/>
+    <text x="20" y="28" font-family="ui-monospace, monospace" font-size="11" fill="#9ca3af" letter-spacing="0.05em">MIN BALANCE ($)</text>
+    <text x="20" y="56" font-family="ui-monospace, monospace" font-size="32" fill="#fbbf24" font-variant-numeric="tabular-nums">$2,840,000.00</text>
+    <text x="20" y="84" font-family="ui-monospace, monospace" font-size="12" fill="#22c55e" font-variant-numeric="tabular-nums">▲ 4.2%</text>
+    
+    <rect x="296" y="0" width="272" height="120" fill="url(#card)" stroke="#1f2937" stroke-width="1" rx="12"/>
+    <text x="316" y="28" font-family="ui-monospace, monospace" font-size="11" fill="#9ca3af" letter-spacing="0.05em">BREACH PROBABILITY</text>
+    <text x="316" y="56" font-family="ui-monospace, monospace" font-size="32" fill="#22c55e" font-variant-numeric="tabular-nums">3.40%</text>
+    <text x="316" y="84" font-family="ui-monospace, monospace" font-size="12" fill="#22c55e" font-variant-numeric="tabular-nums">▼ 1.20 pp</text>
+    
+    <rect x="592" y="0" width="272" height="120" fill="url(#card)" stroke="#1f2937" stroke-width="1" rx="12"/>
+    <text x="612" y="28" font-family="ui-monospace, monospace" font-size="11" fill="#9ca3af" letter-spacing="0.05em">BREACH COUNT</text>
+    <text x="612" y="56" font-family="ui-monospace, monospace" font-size="32" fill="#ef4444" font-variant-numeric="tabular-nums">34</text>
+    <text x="612" y="84" font-family="ui-monospace, monospace" font-size="12" fill="#ef4444" font-variant-numeric="tabular-nums">▲ 6</text>
+    
+    <rect x="888" y="0" width="272" height="120" fill="url(#card)" stroke="#1f2937" stroke-width="1" rx="12"/>
+    <text x="908" y="28" font-family="ui-monospace, monospace" font-size="11" fill="#9ca3af" letter-spacing="0.05em">SIMULATIONS</text>
+    <text x="908" y="56" font-family="ui-monospace, monospace" font-size="32" fill="#fbbf24" font-variant-numeric="tabular-nums">1,000</text>
+    <text x="908" y="84" font-family="ui-monospace, monospace" font-size="12" fill="#9ca3af" font-variant-numeric="tabular-nums">MONTE CARLO</text>
+  </g>
+  
+  <!-- Controls -->
+  <g transform="translate(32, 240)">
+    <rect x="0" y="0" width="1136" height="72" fill="#0f172a" stroke="#1f2937" stroke-width="1" rx="12"/>
+    <text x="20" y="28" font-family="ui-monospace, monospace" font-size="11" fill="#9ca3af">OPENING BALANCE ($)</text>
+    <rect x="20" y="46" width="160" height="24" fill="#111827" stroke="#374151" stroke-width="1" rx="6"/>
+    <text x="40" y="62" font-family="ui-monospace, monospace" font-size="12" fill="#e5e7eb">100000000</text>
+    <text x="200" y="28" font-family="ui-monospace, monospace" font-size="11" fill="#9ca3af">MIN BUFFER ($)</text>
+    <rect x="200" y="46" width="160" height="24" fill="#111827" stroke="#374151" stroke-width="1" rx="6"/>
+    <text x="220" y="62" font-family="ui-monospace, monospace" font-size="12" fill="#e5e7eb">20000000</text>
+    <text x="380" y="28" font-family="ui-monospace, monospace" font-size="11" fill="#9ca3af">INFLOW SHOCK (%)</text>
+    <rect x="400" y="36" width="160" height="6" fill="#374151" rx="3"/>
+    <rect x="400" y="36" width="48" height="6" fill="#fbbf24" rx="3"/>
+    <text x="580" y="28" font-family="ui-monospace, monospace" font-size="11" fill="#9ca3af">SIMULATIONS</text>
+    <rect x="600" y="46" width="120" height="24" fill="#111827" stroke="#374151" stroke-width="1" rx="6"/>
+    <text x="640" y="62" font-family="ui-monospace, monospace" font-size="12" fill="#e5e7eb">1000</text>
+    <rect x="740" y="24" width="120" height="36" fill="#fbbf24" rx="8"/>
+    <text x="790" y="48" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#000">RUN FORECAST</text>
+  </g>
+  
+  <!-- Cash Fan -->
+  <g transform="translate(32, 332)">
+    <rect x="0" y="0" width="552" height="200" fill="url(#card)" stroke="#1f2937" stroke-width="1" rx="12"/>
+    <text x="20" y="28" font-family="ui-monospace, monospace" font-size="13" fill="#f3f4f6" font-weight="600">DAILY CASH POSITION FAN</text>
+    <rect x="20" y="56" width="512" height="110" fill="#0f172a" stroke="#1f2937" stroke-width="1" rx="8"/>
+    <text x="40" y="80" font-family="ui-monospace, monospace" font-size="11" fill="#9ca3af">P10 / P50 / P90</text>
+    <text x="40" y="104" font-family="ui-monospace, monospace" font-size="10" fill="#9ca3af">Day 1 · Day 30 · Day 90</text>
+    <rect x="40" y="126" width="32" height="10" fill="#22c55e" rx="2"/>
+    <text x="78" y="134" font-family="ui-monospace, monospace" font-size="10" fill="#e5e7eb">P10 (conservative)</text>
+    <rect x="40" y="146" width="32" height="10" fill="#fbbf24" rx="2"/>
+    <text x="78" y="154" font-family="ui-monospace, monospace" font-size="10" fill="#e5e7eb">P50 (median)</text>
+    <rect x="40" y="166" width="32" height="10" fill="#ef4444" rx="2"/>
+    <text x="78" y="174" font-family="ui-monospace, monospace" font-size="10" fill="#e5e7eb">P90 (stress)</text>
+  </g>
+  
+  <!-- Sweep vs Credit Line -->
+  <g transform="translate(608, 332)">
+    <rect x="0" y="0" width="560" height="444" fill="url(#card)" stroke="#1f2937" stroke-width="1" rx="12"/>
+    <text x="20" y="28" font-family="ui-monospace, monospace" font-size="13" fill="#f3f4f6" font-weight="600">SWEEP vs CREDIT-LINE COST</text>
+    <rect x="20" y="56" width="520" height="376" fill="#0f172a" stroke="#1f2937" stroke-width="1" rx="8"/>
+    <text x="40" y="80" font-family="ui-monospace, monospace" font-size="11" fill="#9ca3af">SHORTFALL ($)</text>
+    <text x="40" y="104" font-family="ui-monospace, monospace" font-size="28" fill="#fbbf24" font-variant-numeric="tabular-nums">$50,000,000.00</text>
+    <text x="40" y="136" font-family="ui-monospace, monospace" font-size="11" fill="#9ca3af">SWEEP RATE (BPS)</text>
+    <rect x="40" y="152" width="220" height="24" fill="#111827" stroke="#374151" stroke-width="1" rx="6"/>
+    <text x="60" y="168" font-family="ui-monospace, monospace" font-size="12" fill="#e5e7eb">50</text>
+    <text x="40" y="196" font-family="ui-monospace, monospace" font-size="11" fill="#9ca3af">CREDIT-LINE RATE (BPS)</text>
+    <rect x="40" y="212" width="220" height="24" fill="#111827" stroke="#374151" stroke-width="1" rx="6"/>
+    <text x="60" y="228" font-family="ui-monospace, monospace" font-size="12" fill="#e5e7eb">100</text>
+    <text x="40" y="268" font-family="ui-monospace, monospace" font-size="13" fill="#22c55e" font-weight="700">CHEAPER: SWEEP</text>
+    <text x="40" y="292" font-family="ui-monospace, monospace" font-size="11" fill="#22c55e">Savings: $4,109.59</text>
+  </g>
+  
+  <text x="32" y="772" font-family="ui-monospace, monospace" font-size="11" fill="#6b7280">Analytical demonstration only — not treasury or legal advice. Exact Decimal / integer cents end-to-end.</text>
+</svg>

@@ -18,6 +18,19 @@ flowchart LR
     API --> UI[Interactive dashboard: buffer & shock sliders, KPI cards, cost comparison, CSV/PDF export]
 ```
 
+## UI / Dashboard Preview
+
+![Corporate Treasury & Cash-Flow Liquidity Forecaster Dashboard](docs/assets/dashboard-preview.svg)
+
+The interactive dashboard (`web/index.html`) connects to the FastAPI service at `http://localhost:8000` and provides:
+
+- **KPI cards** with tabular-nums monospace formatting for min balance, breach probability
+- **Opening balance, min buffer, inflow shock & simulation count controls**
+- **Daily cash position fan** with P10/P50/P90 Monte Carlo paths
+- **Sweep vs credit-line cost comparison** with cheaper-option identification
+- **CSV and PDF export** tied to the active run ID
+- **Dark/light mode support** with high-contrast institutional styling
+
 ## Financial Math Policy
 All currency values use exact `Decimal` and integer minor units (cents) end-to-end. Monte Carlo simulation runs in integer cents. No unrounded floating-point arithmetic is used for balances, costs, or breach calculations.
 
